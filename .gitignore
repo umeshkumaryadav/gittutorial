@@ -9,3 +9,4 @@ obj/
 # Visual Studio user settings
 *.user
 *.suo
+/.vs/slnx.sqlite
